@@ -1,0 +1,20 @@
+{
+  "name": "JARVIS Mobile",
+  "short_name": "JARVIS",
+  "description": "Assistente móvel conectado ao OpenJarvis",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06111b",
+  "theme_color": "#07131e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
